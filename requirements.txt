@@ -1,0 +1,44 @@
+# core
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+
+# db
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+
+# validation
+pydantic==2.6.1
+pydantic-settings==2.2.1
+
+# auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+
+# env
+python-dotenv==1.0.1
+
+# files
+python-multipart==0.0.9
+pillow==10.2.0
+
+# background
+celery==5.3.6
+redis==5.0.1
+
+# payments
+razorpay==1.4.2
+
+# http
+httpx==0.26.0
+
+# logging
+loguru==0.7.2
+sentry-sdk==1.40.0
+
+# migrations
+alembic==1.13.1
+
+# testing
+pytest==8.0.0
+pytest-asyncio==0.23.5
