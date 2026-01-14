@@ -27,7 +27,7 @@ def create_application() -> FastAPI:
         CORSMiddleware,
         allow_origins=settings.BACKEND_CORS_ORIGINS,
         allow_credentials=True,
-        allow_Methods=["*"],
+        allow_methods=["*"],
         allow_headers=["*"]
         )
     
